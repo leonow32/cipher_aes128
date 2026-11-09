@@ -4,7 +4,7 @@
 
 #include "../uCosmos/uCosmos.h"
 #include "../_config/aes128_config.h"
-#if AES128_USE_ECB
+#if AES128_USE_ECB_ESP32
 #include "aes/esp_aes.h"
 
 namespace aes128_ecb {
