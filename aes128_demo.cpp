@@ -28,7 +28,6 @@ void aes128_ecb_encrypt_cmd(int argc, char * argv[]) {
 }
 
 void aes128_ecb_decrypt_cmd(int argc, char * argv[]) {
-	printf("%s\n", __func__);
 	uint8_t data[128]  = {0};
 	size_t length = 0;
 	if(parse_hex_string(argv[1], data, &length, sizeof(data))) return;
@@ -67,7 +66,6 @@ void aes128_ecb_soft_encrypt_cmd(int argc, char * argv[]) {
 }
 
 void aes128_ecb_soft_decrypt_cmd(int argc, char * argv[]) {
-	printf("%s\n", __func__);
 	uint8_t data[128]  = {0};
 	size_t length = 0;
 	if(parse_hex_string(argv[1], data, &length, sizeof(data))) return;
@@ -144,7 +142,6 @@ void aes128_cbc_soft_encrypt_cmd(int argc, char * argv[]) {
 }
 
 void aes128_cbc_soft_decrypt_cmd(int argc, char * argv[]) {
-	printf("%s\n", __func__);
 	uint8_t data[128]  = {0};
 	size_t length = 0;
 	if(parse_hex_string(argv[1], data, &length, sizeof(data))) return;
