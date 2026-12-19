@@ -1,7 +1,9 @@
 #include "../_config/_config.h"
 #if COMPONENT_CIPHER_AES128
 #include "aes128_cbc_esp32.h"
+
 #if AES128_USE_CBC_ESP32
+#include "aes/esp_aes.h"
 
 namespace aes128_cbc {
 

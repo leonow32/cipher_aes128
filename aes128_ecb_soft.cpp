@@ -1,7 +1,7 @@
 #include "../_config/_config.h"
 #if COMPONENT_CIPHER_AES128
-#define LOG_LOCAL_LEVEL ESP_LOG_INFO
 #include "aes128_ecb_soft.h"
+
 #if AES128_USE_ECB_SOFT
 
 #define AES_BLOCK_SIZE 16

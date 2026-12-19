@@ -2,8 +2,8 @@
 #define AES128_CBC_SOFT_H_
 #if COMPONENT_CIPHER_AES128
 
-#include "../uCosmos/uCosmos.h"
 #include "../_config/aes128_config.h"
+#include "uCosmos/uCosmos.h"
 
 #if AES128_CONFIG_VERSION < 261217
 	#error "The version of the configuration file stored in the repository is not supported. Please copy `cipher_aes128/template/aes128_config.h` to your `_config` folder"
