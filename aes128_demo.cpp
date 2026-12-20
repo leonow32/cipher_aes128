@@ -1,6 +1,5 @@
 #include "_config/_config.h"
 #if COMPONENT_CIPHER_AES128
-#include "aes128_demo.h"
 #include "aes128_cbc_soft.h"
 #include "aes128_cbc_esp32.h"
 #include "aes128_ecb_soft.h"
