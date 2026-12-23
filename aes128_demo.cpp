@@ -4,7 +4,7 @@
 #include "aes128_cbc_esp32.h"
 #include "aes128_ecb_soft.h"
 #include "aes128_ecb_esp32.h"
-#include "../uCosmos/uCosmos.h"
+#include "uCosmos/uCosmos.h"
 #if AES128_USE_DEMO_COMMANDS
 
 namespace aes128_demo {

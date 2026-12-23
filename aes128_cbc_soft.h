@@ -2,7 +2,7 @@
 #define AES128_CBC_SOFT_H_
 #if COMPONENT_CIPHER_AES128
 
-#include "../_config/aes128_config.h"
+#include "_config/aes128_config.h"
 #include "uCosmos/uCosmos.h"
 
 #if AES128_CONFIG_VERSION < 261217

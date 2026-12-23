@@ -1,4 +1,4 @@
-#include "../_config/_config.h"
+#include "_config/_config.h"
 #if COMPONENT_CIPHER_AES128
 #include "aes128_ecb_soft.h"
 
