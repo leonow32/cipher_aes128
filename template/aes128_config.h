@@ -11,9 +11,12 @@
 	constexpr uint8_t aes128_iv[16]  = {0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00};
 
 	#define AES128_USE_CBC_SOFT				true		// Cipher Block Chaining: Each plaintext block is XORed with the previous ciphertext block before encryption. Requires IV, more secure, recommended.
-	#define AES128_USE_CBC_ESP32			false		
 	#define AES128_USE_ECB_SOFT				true		// Electronic Codebook: Divides plaintext into fixed-size blocks, each encrypted independently. No IV needed, but less secure, not recommended for sensitive data.
-	#define AES128_USE_ECB_ESP32			false		
+	
+	#if ESP_PLATFORM
+		#define AES128_USE_CBC_ESP32		true		
+		#define AES128_USE_ECB_ESP32		true		
+	#endif	
 
 	#define AES128_USE_DEMO_COMMANDS 		true
 	#define AES128_CONFIG_DONE
