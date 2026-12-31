@@ -26,7 +26,7 @@ void aes128_ecb_encrypt_cmd(int argc, char * argv[]) {
 	aes128_ecb::encrypt(data, data, length);
 	timer.end();
 	
-	printf("ciphertext[%u]: ", length);
+	printf("ciphertext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -40,7 +40,7 @@ void aes128_ecb_decrypt_cmd(int argc, char * argv[]) {
 	aes128_ecb::decrypt(data, data, length);
 	timer.end();
 
-	printf("plaintext[%u]: ", length);
+	printf("plaintext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -64,7 +64,7 @@ void aes128_ecb_soft_encrypt_cmd(int argc, char * argv[]) {
 	aes128_ecb_soft::encrypt(data, data, length);
 	timer.end();
 	
-	printf("ciphertext[%u]: ", length);
+	printf("ciphertext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -78,7 +78,7 @@ void aes128_ecb_soft_decrypt_cmd(int argc, char * argv[]) {
 	aes128_ecb_soft::decrypt(data, data, length);
 	timer.end();
 
-	printf("plaintext[%u]: ", length);
+	printf("plaintext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -102,7 +102,7 @@ void aes128_cbc_encrypt_cmd(int argc, char * argv[]) {
 	aes128_cbc::encrypt(data, data, length);
 	timer.end();
 	
-	printf("ciphertext[%u]: ", length);
+	printf("ciphertext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -116,7 +116,7 @@ void aes128_cbc_decrypt_cmd(int argc, char * argv[]) {
 	aes128_cbc::decrypt(data, data, length);
 	timer.end();
 
-	printf("plaintext[%u]: ", length);
+	printf("plaintext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -140,7 +140,7 @@ void aes128_cbc_soft_encrypt_cmd(int argc, char * argv[]) {
 	aes128_cbc_soft::encrypt(data, data, length);
 	timer.end();
 	
-	printf("ciphertext[%u]: ", length);
+	printf("ciphertext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
@@ -154,7 +154,7 @@ void aes128_cbc_soft_decrypt_cmd(int argc, char * argv[]) {
 	aes128_cbc_soft::decrypt(data, data, length);
 	timer.end();
 
-	printf("plaintext[%u]: ", length);
+	printf("plaintext[%zu]: ", length);
 	print_hexstr(data, length, true);
 	timer.print();
 }
